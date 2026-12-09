@@ -16,7 +16,7 @@ const render = () => {
     const deleteBtn = document.createElement('button')
 
     text.textContent = task.text
-    doneBtn.textContent = 'O'
+    doneBtn.textContent = '✅'
     deleteBtn.textContent = 'X'
     deleteBtn.classList.add('delete')
 
